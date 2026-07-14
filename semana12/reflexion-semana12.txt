@@ -1,0 +1,5 @@
+Durante este curso aprendí que la tecnología puede ser una herramienta poderosa para fortalecer la participación ciudadana, siempre que se use con organización y responsabilidad. Comprendí cómo una base de datos permite estructurar la información de una comunidad de forma clara y accesible.
+
+También aprendí la importancia de la autenticación para proteger el acceso a la información, y cómo una interfaz sencilla puede acercar la tecnología a personas sin conocimientos técnicos. El trabajo con backlog e iteraciones me mostró que la organización del equipo es tan importante como el código mismo.
+
+Finalmente, entendí que la automatización, como generar documentos o enviar notificaciones, debe complementar el trabajo humano sin reemplazar la revisión ni exponer datos sensibles. En conjunto, estos aprendizajes me dejan claro que la tecnología comunitaria debe construirse con ética, privacidad y compromiso social.

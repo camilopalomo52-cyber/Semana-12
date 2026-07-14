@@ -1,0 +1,7 @@
+Evento: se registra una nueva causa en la plataforma.
+
+Mensaje: "Nueva causa creada en la plataforma. ¡Súmate a apoyarla!"
+
+Esta automatización puede configurarse con n8n o Telegram para enviar una notificación automática cada vez que ocurre el evento, sin necesidad de que alguien esté revisando manualmente el sistema.
+
+Información que no debe enviarse por seguridad: cédulas, teléfonos, direcciones, comentarios sensibles o cualquier dato personal de quienes crean o apoyan una causa. El mensaje automático debe limitarse a información general y no sensible.
